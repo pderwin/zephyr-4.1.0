@@ -1425,6 +1425,8 @@ static void rx_timeout(struct k_timer *timer)
 
 static void error_isr(const struct device *dev)
 {
+   printk("HACKED \n");
+#ifdef PHIL
 	NRF_UARTE_Type *uarte = get_uarte_instance(dev);
 	uint32_t err = nrf_uarte_errorsrc_get(uarte);
 	struct uart_event evt = {
@@ -1438,6 +1440,7 @@ static void error_isr(const struct device *dev)
 
 	user_callback(dev, &evt);
 	(void) uarte_nrfx_rx_disable(dev);
+#endif
 }
 
 static void rxstarted_isr(const struct device *dev)
