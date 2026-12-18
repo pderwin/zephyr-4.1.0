@@ -1,0 +1,10 @@
+# Copyright (c) 2020 Andreas Sandberg
+# Copyright (c) 2024 Phil Erwin
+#
+# SPDX-License-Identifier: Apache-2.0
+
+description: Govee Permanent Outdoor Lights
+
+compatible: "govee,permanent_outdoor_lights"
+
+include: govee,permanent-outdoor-lights-base.yaml

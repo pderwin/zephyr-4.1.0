@@ -1,0 +1,14 @@
+# Copyright (c) 2019 Manivannan Sadhasivam
+# Copyright (c) 2020 Andreas Sandberg
+# Copyright (c) 2024 Phil Erwin
+#
+# SPDX-License-Identifier: Apache-2.0
+
+include: spi-device.yaml
+
+properties:
+    power-startup-delay-ms:
+      type: int
+      required: false
+      description: |
+         Placeholder item

@@ -184,6 +184,25 @@
 	};
 };
 
+
+&spi3 {
+	compatible = "nordic,nrf-spim";
+
+	status = "okay";
+
+	pinctrl-0 = <&spi3_default>;
+	pinctrl-1 = <&spi3_sleep>;
+	pinctrl-names = "default", "sleep";
+
+	cs-gpios = <&gpio0 16 (GPIO_ACTIVE_LOW)>;  /* does this need to be the same as NSS below ? */
+
+	govee: goveepod@0 {
+	       compatible = "govee,permanent_outdoor_lights";
+	       reg = <0>;
+	       spi-max-frequency = <16000000>;
+	};
+};
+
 &i2c1 {
 	compatible = "nordic,nrf-twim";
 	status = "okay";
