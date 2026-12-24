@@ -194,8 +194,6 @@
 	pinctrl-1 = <&spi3_sleep>;
 	pinctrl-names = "default", "sleep";
 
-	cs-gpios = <&gpio0 16 (GPIO_ACTIVE_LOW)>;  /* does this need to be the same as NSS below ? */
-
 	govee: goveepod@0 {
 	       compatible = "govee,permanent_outdoor_lights";
 	       reg = <0>;
