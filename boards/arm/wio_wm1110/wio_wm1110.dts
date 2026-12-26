@@ -209,6 +209,15 @@
 	pinctrl-1 = <&i2c1_sleep>;
 	pinctrl-names = "default", "sleep";
 
+	bh1750: bh1750@23 {
+		compatible = "rohm,bh1750";
+		reg = <0x23>;
+		/* Optional properties:
+		 * resolution = <1>; // 0 = low (4 lx), 1 = high (1 lx, default), 2 = high2 (0.5 lx)
+		 * mtreg = <69>;     // Measurement time register (31 to 254, default 69)
+		 */
+	};
+
 	lis3dh: lis3dh@19 {
 		compatible = "st,lis3dh", "st,lis2dh";
 		reg = <0x19>;
